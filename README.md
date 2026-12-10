@@ -7,7 +7,7 @@ Microsoft released fixes on December 8, 2026.
 
 > ⚠️ This is a screening tool, not proof that a device is safe. Test it in your own environment first.
 
-![Before and after test](images/NemesIIS-Before-After.png)
+![Before and after test](NemesIIS-Before-After.png)
 
 ## What it checks
 
